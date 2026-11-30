@@ -11,9 +11,6 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
-![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
 ![Vibe Coding](https://img.shields.io/badge/VIBE_CODING-000000?style=for-the-badge&logo=claude&logoColor=00FF41)
 ![OpenAI SDK](https://img.shields.io/badge/OPENAI_SDK-000000?style=for-the-badge&logo=openai&logoColor=00FF41)
 ![OpenRouter](https://img.shields.io/badge/OPENROUTER-000000?style=for-the-badge&logoColor=00FF41)
