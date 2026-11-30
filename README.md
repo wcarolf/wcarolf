@@ -34,7 +34,6 @@ $ cat profile.txt
 role        : Engenharia de IA
 education   : Tecnologia em Redes de Computadores
 looking_for : AI Engineer 
-building    : Protocolo A.C.T (em andamento)
 location    : São Paulo, SP
 ```
 
@@ -45,16 +44,14 @@ location    : São Paulo, SP
 | **Linguagem** | Python (POO, estruturas de dados, tratamento de erros, JSON) |
 | **IA** | Loop ReAct, function calling, guardrails, engenharia de contexto, OpenAI SDK, OpenRouter |
 | **Web e dados** | requests, BeautifulSoup, integração de APIs REST |
-| **Desenvolvimento web** | HTML, CSS, JavaScript e GitHub Pages, com vibe coding |
+| **Desenvolvimento web** | GitHub Pages com vibe coding |
 | **Ferramentas** | Git, GitHub, VS Code, Google Colab, Linux |
-
-**Em estudo:** vibe coding · avaliação de agentes · RAG · Docker · SQL · conceitos de nuvem
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+.%2Ffeatured_projects_" alt="projeto" />
 
 ### 🧠 [Protocolo A.C.T — Aprender com Tensão](https://github.com/wcarolf/protocolo-aprender-com-tensao) · 🚧 em andamento
 
-Um app de estudos que também é o meu estudo de vibe coding (por que não?). Nasceu da minha própria dificuldade de praticar. É o meu primeiro projeto web, construído com o Claude: a ideia, os requisitos e as regras de estudo partiram de mim.
+Um app de estudos que criei para mim que também é o meu estudo de vibe coding (por que não?). É o meu primeiro projeto web, construído com o Claude: a ideia, os requisitos e as regras de estudo partiram de mim.
 
 <div align="center">
 <a href="https://wcarolf.github.io/protocolo-aprender-com-tensao/"><img src="https://raw.githubusercontent.com/wcarolf/protocolo-aprender-com-tensao/main/docs/imagens/hub.png" alt="Tela inicial do Protocolo A.C.T" width="520" /></a>
