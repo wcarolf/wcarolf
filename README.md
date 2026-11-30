@@ -44,7 +44,7 @@ location    : São Paulo, SP
 | **Linguagem** | Python (POO, estruturas de dados, tratamento de erros, JSON) |
 | **IA** | Loop ReAct, function calling, guardrails, engenharia de contexto, OpenAI SDK, OpenRouter |
 | **Web e dados** | requests, BeautifulSoup, integração de APIs REST |
-| **Web em aprendizado** | HTML, CSS, JavaScript e GitHub Pages, com vibe coding |
+| **Desenvolvimento web** | HTML, CSS, JavaScript e GitHub Pages, com vibe coding |
 | **Ferramentas** | Git, GitHub, VS Code, Google Colab, Linux |
 
 **Em estudo:** vibe coding · avaliação de agentes · RAG · Docker · SQL · conceitos de nuvem
