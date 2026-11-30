@@ -33,6 +33,7 @@ $ cat profile.txt
 role        : Engenharia de IA
 education   : Tecnologia em Redes de Computadores
 looking_for : AI Engineer 
+building    : Protocolo A.C.T (em andamento)
 location    : São Paulo, SP
 ```
 
@@ -43,15 +44,40 @@ location    : São Paulo, SP
 | **Linguagem** | Python (POO, estruturas de dados, tratamento de erros, JSON) |
 | **IA** | Loop ReAct, function calling, guardrails, engenharia de contexto, OpenAI SDK, OpenRouter |
 | **Web e dados** | requests, BeautifulSoup, integração de APIs REST |
+| **Web em aprendizado** | HTML, CSS, JavaScript e GitHub Pages, com vibe coding |
 | **Ferramentas** | Git, GitHub, VS Code, Google Colab, Linux |
 
-**Em estudo:** avaliação de agentes · RAG · Docker · SQL · conceitos de nuvem
+**Em estudo:** vibe coding · avaliação de agentes · RAG · Docker · SQL · conceitos de nuvem
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+.%2Ffeatured_project_" alt="projeto" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+.%2Ffeatured_projects_" alt="projeto" />
+
+### 🧠 [Protocolo A.C.T — Aprender com Tensão](https://github.com/wcarolf/protocolo-aprender-com-tensao) · 🚧 em andamento
+
+Um app de estudos que também é o meu estudo de vibe coding (por que não?). Nasceu da minha própria dificuldade de praticar. É o meu primeiro projeto web, construído com o Claude: a ideia, os requisitos e as regras de estudo partiram de mim.
+
+<div align="center">
+<a href="https://wcarolf.github.io/protocolo-aprender-com-tensao/"><img src="https://raw.githubusercontent.com/wcarolf/protocolo-aprender-com-tensao/main/docs/imagens/hub.png" alt="Tela inicial do Protocolo A.C.T" width="520" /></a>
+</div>
+
+| O que tem | Como funciona |
+|---|---|
+| **68 exercícios** | Lógica, Python, SQL, JSON, redes/APIs e Engenharia de IA |
+| **Foco** | Tela cheia, colar desativado e nenhuma resposta pronta |
+| **Descanso obrigatório** | O próximo exercício só abre quando a contagem termina |
+| **Caderno de Tensão** | Mostra por que não passou e onde pesquisar |
+| **Celular** | Treino de leitura e interpretação |
+| **Vídeos** | Seleção de estudos em português |
+
+[![Usar o app](https://img.shields.io/badge/USAR_O_APP-000000?style=for-the-badge&logo=githubpages&logoColor=00FF41)](https://wcarolf.github.io/protocolo-aprender-com-tensao/)
+[![Repositório](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/wcarolf/protocolo-aprender-com-tensao)
+
+---
 
 ### 🤖 [Autonomous Web Maze Agent](https://github.com/wcarolf/autonomous-web-maze-agent)
 
 Agente autônomo que navega por páginas web e resolve um labirinto online, decidindo a cada passo qual link acessar. Construído sem frameworks de agentes, sobre o SDK da OpenAI conectado ao OpenRouter. Baseado no desafio do laboratório de agentes de Ed Donner.
+
+🔍 **Curiosidade e engenharia reversa:** usei as duas para entender como um agente funciona por dentro, peça por peça.
 
 ```text
 [TAREFA] ──▶ [LLM RACIOCINA]
@@ -87,6 +113,8 @@ Agente autônomo que navega por páginas web e resolve um labirinto online, deci
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+cat+roadmap.md_" alt="roadmap" />
 
 - [x] Agente ReAct com function calling e guardrails
+- [x] Primeiro app web no ar (Protocolo A.C.T)
+- [ ] Protocolo A.C.T: ajustar exercícios e tempos com o uso real
 - [ ] Avaliação: múltiplas execuções com taxa de sucesso, passos e custo
 - [ ] Agente de pesquisa com busca na web e saída estruturada
 - [ ] RAG: agente que responde com base em documentos
