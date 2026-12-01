@@ -51,19 +51,21 @@ location    : São Paulo, SP
 
 ### 🧠 [Protocolo A.C.T — Aprender com Tensão](https://github.com/wcarolf/protocolo-aprender-com-tensao) · 🚧 em andamento
 
-Um app de estudos que criei para mim que também é o meu estudo de vibe coding (por que não?). É o meu primeiro projeto web, construído com o Claude: a ideia, os requisitos e as regras de estudo partiram de mim.
+Um app de estudos que criei para mim que também é o meu estudo de vibe coding (por que não?). É o meu primeiro projeto web, construído com o Claude: a ideia, os requisitos e as regras de estudo partiram de mim. Nasceu da vontade de estudar enquanto trabalho, aproveitando as brechas.
 
 <div align="center">
-<a href="https://wcarolf.github.io/protocolo-aprender-com-tensao/"><img src="https://raw.githubusercontent.com/wcarolf/protocolo-aprender-com-tensao/main/docs/imagens/hub.png" alt="Tela inicial do Protocolo A.C.T" width="520" /></a>
+<a href="https://wcarolf.github.io/protocolo-aprender-com-tensao/"><img src="https://raw.githubusercontent.com/wcarolf/protocolo-aprender-com-tensao/main/docs/imagens/capa.png" alt="Protocolo A.C.T no computador e a Oficina de Código no celular" width="800" /></a>
 </div>
 
 | O que tem | Como funciona |
 |---|---|
 | **68 exercícios** | Lógica, Python, SQL, JSON, redes/APIs e Engenharia de IA |
-| **Foco** | Tela cheia, colar desativado e nenhuma resposta pronta |
+| **Foco no PC** | Tela cheia, colar desativado e nenhuma resposta pronta |
 | **Descanso obrigatório** | O próximo exercício só abre quando a contagem termina |
 | **Caderno de Tensão** | Mostra por que não passou e onde pesquisar |
-| **Celular** | Treino de leitura e interpretação |
+| **Celular** | Treino de leitura e a **Oficina de Código**: quebrar, prever e escrever Python e SQL |
+| **Balões de dica** | Na Oficina, em etapas, sem entregar a resposta |
+| **Retorno** | Só no fim do bloco: onde a estrutura do código errou e onde melhorar |
 | **Vídeos** | Seleção de estudos em português |
 
 [![Usar o app](https://img.shields.io/badge/USAR_O_APP-000000?style=for-the-badge&logo=githubpages&logoColor=00FF41)](https://wcarolf.github.io/protocolo-aprender-com-tensao/)
@@ -75,7 +77,7 @@ Um app de estudos que criei para mim que também é o meu estudo de vibe coding 
 
 Agente autônomo que navega por páginas web e resolve um labirinto online, decidindo a cada passo qual link acessar. Construído sem frameworks de agentes, sobre o SDK da OpenAI conectado ao OpenRouter. Baseado no desafio do laboratório de agentes de Ed Donner.
 
-🔍 **Curiosidade e engenharia reversa:** usei as duas para entender como um agente funciona por dentro, peça por peça.
+🔍 **Curiosidade e engenharia reversa:** peguei o código do laboratório de agentes de [Ed Donner](https://www.linkedin.com/in/eddonner/) e destrinchei linha por linha, testando e documentando no Google Colab. O objetivo não era só rodar o notebook, e sim enxergar o que acontece por baixo do capô quando uma LLM interage com o mundo real. A LLM nunca vê o código Python: ela recebe um schema JSON da ferramenta e decide qual URL acessar.
 
 ```text
 [TAREFA] ──▶ [LLM RACIOCINA]
