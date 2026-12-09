@@ -1,43 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=120&section=header" alt="" />
+<img src="./header.svg" alt="Ana Caroliny - AI Engineering" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=3000&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&repeat=false&width=800&height=80&lines=ANA+CAROLINY_" alt="Ana Caroliny" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=00E5FF&background=000000&center=true&vCenter=true&repeat=false&width=800&height=40&lines=%5B+AI+ENGINEERING+%5D_" alt="AI Engineering" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00FF41&background=000000&center=true&vCenter=true&width=800&height=40&lines=%5B+SYSTEM+ONLINE+%5D;Wake+up%2C+Ana...;LLM+%2F%2F+Tool+Calling+%2F%2F+Guardrails" alt="typing" />
-
-<br/>
-
-![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![Vibe Coding](https://img.shields.io/badge/VIBE_CODING-000000?style=for-the-badge&logo=claude&logoColor=00FF41)
-![OpenAI SDK](https://img.shields.io/badge/OPENAI_SDK-000000?style=for-the-badge&logo=openai&logoColor=00FF41)
-![OpenRouter](https://img.shields.io/badge/OPENROUTER-000000?style=for-the-badge&logoColor=00FF41)
-![Google Colab](https://img.shields.io/badge/COLAB-000000?style=for-the-badge&logo=googlecolab&logoColor=00FF41)
-![Linux](https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
-![VS Code](https://img.shields.io/badge/VS_CODE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=00FF41)
-![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=00FF41)
-
+![Python](https://img.shields.io/badge/PYTHON-1d8fe0?style=for-the-badge&logo=python&logoColor=white)
+![Vibe Coding](https://img.shields.io/badge/VIBE_CODING-12b5cb?style=for-the-badge&logo=claude&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/OPENAI_SDK-4a7fe8?style=for-the-badge&logo=openai&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OPENROUTER-7a6ae6?style=for-the-badge&logoColor=white)
+![Google Colab](https://img.shields.io/badge/COLAB-1d8fe0?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-12b5cb?style=for-the-badge&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-4a7fe8?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-7a6ae6?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-<br/>
+## Sobre mim
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+whoami_" alt="whoami" />
+| | |
+|---|---|
+| **Área** | Engenharia de IA |
+| **Formação** | Tecnologia em Redes de Computadores |
+| **Buscando** | AI Engineer |
+| **Local** | São Paulo, SP |
 
-```bash
-$ whoami
-ana_caroliny
-
-$ cat profile.txt
-role        : Engenharia de IA
-education   : Tecnologia em Redes de Computadores
-looking_for : AI Engineer 
-location    : São Paulo, SP
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+cat+stack.json_" alt="stack" />
+## Stack
 
 | Área | Tecnologias |
 |---|---|
@@ -47,7 +32,7 @@ location    : São Paulo, SP
 | **Desenvolvimento web** | GitHub Pages com vibe coding |
 | **Ferramentas** | Git, GitHub, VS Code, Google Colab, Linux |
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+.%2Ffeatured_projects_" alt="projeto" />
+## Projetos em destaque
 
 ### 🧠 [Protocolo A.C.T — Aprender com Tensão](https://github.com/wcarolf/protocolo-aprender-com-tensao) · 🚧 em andamento
 
@@ -68,8 +53,8 @@ Um app de estudos que criei para mim que também é o meu estudo de vibe coding 
 | **Retorno** | Só no fim do bloco: onde a estrutura do código errou e onde melhorar |
 | **Vídeos** | Seleção de estudos em português |
 
-[![Usar o app](https://img.shields.io/badge/USAR_O_APP-000000?style=for-the-badge&logo=githubpages&logoColor=00FF41)](https://wcarolf.github.io/protocolo-aprender-com-tensao/)
-[![Repositório](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/wcarolf/protocolo-aprender-com-tensao)
+[![Usar o app](https://img.shields.io/badge/USAR_O_APP-1d8fe0?style=for-the-badge&logo=githubpages&logoColor=white)](https://wcarolf.github.io/protocolo-aprender-com-tensao/)
+[![Repositório](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-7a6ae6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wcarolf/protocolo-aprender-com-tensao)
 
 ---
 
@@ -107,10 +92,10 @@ Agente autônomo que navega por páginas web e resolve um labirinto online, deci
 | **Tolerância a falhas** | Erros voltam ao modelo como feedback para ele corrigir a rota |
 | **Controle de execução** | Limite de passos contra loops infinitos e gasto excessivo de API |
 
-[![Repositório](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/wcarolf/autonomous-web-maze-agent)
-[![Open In Colab](https://img.shields.io/badge/ABRIR_NO_COLAB-000000?style=for-the-badge&logo=googlecolab&logoColor=00E5FF)](https://colab.research.google.com/drive/1oo4GJg_RPw-NOrLufhBOiuy3SixUi1Eh?usp=sharing)
+[![Repositório](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-7a6ae6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wcarolf/autonomous-web-maze-agent)
+[![Open In Colab](https://img.shields.io/badge/ABRIR_NO_COLAB-12b5cb?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1oo4GJg_RPw-NOrLufhBOiuy3SixUi1Eh?usp=sharing)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+cat+roadmap.md_" alt="roadmap" />
+## Roadmap
 
 - [x] Agente ReAct com function calling e guardrails
 - [x] Primeiro app web no ar (Protocolo A.C.T)
@@ -120,13 +105,13 @@ Agente autônomo que navega por páginas web e resolve um labirinto online, deci
 - [ ] RAG: agente que responde com base em documentos
 - [ ] Containerização com Docker
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=1000&color=00FF41&background=000000&center=false&vCenter=true&repeat=false&width=800&height=44&lines=%3E+.%2Fcontact_" alt="contato" />
+## Contato
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/anacarolinyfmachado)
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/wcarolf)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-1d8fe0?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anacarolinyfmachado)
+[![GitHub](https://img.shields.io/badge/GITHUB-7a6ae6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wcarolf)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=100&section=footer" alt="footer" />
+<img src="./footer.svg" alt="" width="100%" />
 
 </div>
