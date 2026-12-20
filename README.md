@@ -1,12 +1,13 @@
 <div align="center">
 
-# 🌃 ANA CAROLINY FERNANDES MACHADO
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,50:00F0FF,100:FF003C&height=180&section=header&text=ANA%20CAROLINY&fontSize=48&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=INFRASTRUCTURE%20%2F%2F%20CLOUD%20%2F%2F%20DEVOPS&descAlignY=58&descSize=16" width="100%" />
 
-### `INFRASTRUCTURE // CLOUD // DEVOPS // COMPUTER NETWORKS`
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anacarolinyfmachado)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FCEE0A)](https://github.com/wcarolf)
+![Location](https://img.shields.io/badge/S%C3%A3o%20Paulo-Brazil-FCEE0A?style=for-the-badge&logo=googlemaps&logoColor=black)
+![Status](https://img.shields.io/badge/STATUS-ONLINE-00F0FF?style=for-the-badge&logo=terminal&logoColor=black)
 
-**São Paulo, Brazil — Night City sector**
-
-`STATUS: ONLINE` · `CLASS: CLOUD ENGINEER IN TRAINING` · `MISSION: BUILD, AUTOMATE, DEPLOY`
+### `CLASS: CLOUD ENGINEER IN TRAINING` · `MISSION: BUILD, AUTOMATE, DEPLOY`
 
 </div>
 
@@ -32,19 +33,42 @@ Gosto de diagnosticar o problema, encontrar a causa raiz e explicar a solução 
 
 Também estudei inteligência artificial, IA generativa, engenharia de prompt, LLM, SLM e deep learning. Entender IA hoje é essencial no dia a dia e no trabalho. Vejo a IA como uma assistente: ela acelera, mas quem entende o sistema sou eu.
 
+---
+
 ## ⚙️ Stack
 
-```text
-CLOUD        AWS EC2 · IaaS · PaaS · SaaS · Cloud Computing
-SYSTEMS      Linux · Windows · Ubuntu Server · WSL · SSH
-NETWORKING   TCP/IP · DNS · DHCP · Subnets · IP Addressing
-DEVOPS       Docker · Git · GitHub · VS Code
-AUTOMATION   Python · REST APIs · SQL · MySQL
-```
+<div align="center">
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+| Area | Tools and knowledge |
+|---|---|
+| ☁️ Cloud | AWS EC2 · IaaS · PaaS · SaaS · Cloud Computing |
+| 🖥️ Systems | Linux · Windows · Ubuntu Server · WSL · SSH |
+| 🌐 Networking | TCP/IP · DNS · DHCP · Subnets · IP Addressing · Network Topology |
+| 🔧 DevOps | Docker · Git · GitHub · VS Code |
+| 🤖 Automation | Python · REST APIs · SQL · MySQL |
+
+---
 
 ## 🧪 Labs and projects
 
-- [Remote Linux and AWS access lab](https://github.com/wcarolf/laboratorio-acesso-remoto-linux-aws): WSL, Ubuntu Server virtual machine with Bridge networking, OpenSSH, PuTTY with password and private key, and an Amazon EC2 instance with .pem/.ppk keys, including Security Group restricted to my own IP, key management and cost awareness.
+| Project | What it shows |
+|---|---|
+| [Remote Linux and AWS access lab](https://github.com/wcarolf/laboratorio-acesso-remoto-linux-aws) | WSL, Ubuntu Server virtual machine with Bridge networking, OpenSSH, PuTTY with password and private key, and an Amazon EC2 instance with .pem/.ppk keys, including Security Group restricted to my own IP, key management and cost awareness |
+
+---
 
 ## 🗺️ Roadmap
 
@@ -54,11 +78,15 @@ AUTOMATION   Python · REST APIs · SQL · MySQL
 - [ ] Docker and containers
 - [ ] DevOps fundamentals and automation with Python
 
+---
+
 ## 📡 Contact
 
-- LinkedIn: https://www.linkedin.com/in/anacarolinyfmachado
-
 <div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anacarolinyfmachado)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF003C,50:00F0FF,100:FCEE0A&height=120&section=footer" width="100%" />
 
 `WAKE UP, SAMURAI. WE HAVE INFRASTRUCTURE TO BUILD.`
 
