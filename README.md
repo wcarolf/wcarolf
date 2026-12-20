@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,100:1F6FEB&height=160&section=header&text=Ana%20Caroliny%20Fernandes%20Machado&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Infrastructure%20%7C%20Cloud%20%7C%20DevOps%20%7C%20Computer%20Networks&descAlignY=58&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:245EDB,50:3C8DDE,100:7EC850&height=160&section=header&text=Ana%20Caroliny%20Fernandes%20Machado&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Infrastructure%20%7C%20Cloud%20%7C%20DevOps%20%7C%20Computer%20Networks&descAlignY=58&descSize=15" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anacarolinyfmachado)
-![Location](https://img.shields.io/badge/S%C3%A3o%20Paulo%2C%20Brazil-1F6FEB?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-FCEE0A?style=flat-square&logoColor=black)
+![Location](https://img.shields.io/badge/S%C3%A3o%20Paulo%2C%20Brazil-245EDB?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-7EC850?style=flat-square&logoColor=black)
 
 </div>
 
@@ -73,6 +73,8 @@ LinkedIn: https://www.linkedin.com/in/anacarolinyfmachado
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0B0F19&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7EC850,50:3C8DDE,100:245EDB&height=90&section=footer" width="100%" />
+
+`Start > Programs > Cloud > DevOps`
 
 </div>
