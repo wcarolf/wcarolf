@@ -10,6 +10,8 @@
 
 ## `//` About me
 
+**Open to internships and junior roles in Infrastructure, Cloud and DevOps.**
+
 I am Ana, curious by nature, the kind of person who does not rest until she understands how things work from the inside.
 
 That curiosity led me to cloud infrastructure. My focus is Infrastructure, Cloud and DevOps. I study Computer Networks at Anhanguera, graduating in January 2029, and I learn by building labs: Linux, Ubuntu Server, WSL, SSH access with private keys and Amazon EC2 instances.
@@ -19,6 +21,8 @@ I like diagnosing problems, finding the root cause and explaining the solution i
 I have also studied artificial intelligence, generative AI, prompt engineering, LLMs, SLMs and deep learning. Understanding AI today is essential in daily life and at work. I see AI as an assistant: it speeds things up, but I am the one who understands the system.
 
 ## `//` Sobre mim
+
+**Busco estágio ou vaga júnior em Infraestrutura, Cloud e DevOps.**
 
 Sou a Ana, curiosa por natureza, do tipo que não sossega enquanto não entende como as coisas funcionam por dentro.
 
@@ -58,6 +62,10 @@ Também estudei inteligência artificial, IA generativa, engenharia de prompt, L
 **[Remote Linux and AWS access lab](https://github.com/wcarolf/laboratorio-acesso-remoto-linux-aws)**
 
 WSL, Ubuntu Server virtual machine with Bridge networking, OpenSSH, PuTTY with password and private key, and an Amazon EC2 instance with .pem/.ppk keys.
+
+**[DevOps Labs](https://github.com/wcarolf/devops-labs)** · [site](https://wcarolf.github.io/devops-labs/)
+
+Study roadmap and lab notes: Linux, AWS EC2 and what comes next.
 
 ## `//` Roadmap
 
