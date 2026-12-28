@@ -45,7 +45,7 @@ Sou a Ana, curiosa por natureza: não sossego enquanto não entendo como as cois
 
 **Familiar with:** TCP/IP, DNS, DHCP, subnetting, IaaS, PaaS and SaaS.
 
-**Currently studying:** AWS Cloud Practitioner, Python, SQL and MySQL.
+**Currently studying:** Linux, AWS, Docker, Kubernetes, CI/CD with GitLab, Python, SQL and MySQL.
 
 ## `//` Labs and projects
 
@@ -62,7 +62,7 @@ Study roadmap and lab notes: Linux, AWS EC2 and what comes next.
 - Linux Fundamentals
 - Computer networks in hands-on labs
 - AWS cloud labs: Security Groups, Elastic IP and volumes
-- Docker and containers
+- Docker, Kubernetes and CI/CD with GitLab
 - DevOps fundamentals and automation with Python
 
 ## `//` Contact
