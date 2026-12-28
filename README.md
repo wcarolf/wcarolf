@@ -14,7 +14,7 @@
 
 I am Ana, curious by nature, the kind of person who does not rest until she understands how things work from the inside.
 
-That curiosity led me to cloud infrastructure. My focus is Infrastructure, Cloud and DevOps. I study Computer Networks at Anhanguera, graduating in January 2029, and I learn by building labs: Linux, Ubuntu Server, WSL, SSH access with private keys and Amazon EC2 instances.
+That curiosity led me to cloud infrastructure. My focus is Infrastructure, Cloud and DevOps. I study Computer Networks at Anhanguera, graduating in January 2029, and I learn by building labs: Ubuntu Server, WSL, SSH access with private keys and Amazon EC2 instances.
 
 I like diagnosing problems, finding the root cause and explaining the solution in a simple way. That is how I work and how I learn.
 
@@ -26,7 +26,7 @@ I have also studied artificial intelligence, generative AI, prompt engineering, 
 
 Sou a Ana, curiosa por natureza, do tipo que não sossega enquanto não entende como as coisas funcionam por dentro.
 
-Foi essa curiosidade que me levou para a infraestrutura em nuvem. Meu foco é Infraestrutura, Cloud e DevOps. Estudo Redes de Computadores na Anhanguera, com conclusão prevista para janeiro de 2029, e aprendo construindo laboratórios: Linux, Ubuntu Server, WSL, acesso SSH com chave privada e instâncias Amazon EC2.
+Foi essa curiosidade que me levou para a infraestrutura em nuvem. Meu foco é Infraestrutura, Cloud e DevOps. Estudo Redes de Computadores na Anhanguera, com conclusão prevista para janeiro de 2029, e aprendo construindo laboratórios: Ubuntu Server, WSL, acesso SSH com chave privada e instâncias Amazon EC2.
 
 Gosto de diagnosticar o problema, encontrar a causa raiz e explicar a solução de um jeito simples. É assim que eu trabalho e é assim que eu aprendo.
 
