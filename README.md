@@ -12,25 +12,13 @@
 
 **Open to internships and junior roles in Infrastructure, Cloud and DevOps.**
 
-I am Ana, curious by nature, the kind of person who does not rest until she understands how things work from the inside.
-
-That curiosity led me to cloud infrastructure. My focus is Infrastructure, Cloud and DevOps. I study Computer Networks at Anhanguera, graduating in January 2029, and I learn by building labs: Ubuntu Server, WSL, SSH access with private keys and Amazon EC2 instances.
-
-I like diagnosing problems, finding the root cause and explaining the solution in a simple way. That is how I work and how I learn.
-
-I have also studied artificial intelligence, generative AI, prompt engineering, LLMs, SLMs and deep learning. Understanding AI today is essential in daily life and at work. I see AI as an assistant: it speeds things up, but I am the one who understands the system.
+I am Ana, curious by nature: I do not rest until I understand how things work from the inside. I study Computer Networks at Anhanguera (graduating in 2029) and learn hands-on with Linux, SSH and AWS EC2 labs.
 
 ## `//` Sobre mim
 
 **Busco estágio ou vaga júnior em Infraestrutura, Cloud e DevOps.**
 
-Sou a Ana, curiosa por natureza, do tipo que não sossega enquanto não entende como as coisas funcionam por dentro.
-
-Foi essa curiosidade que me levou para a infraestrutura em nuvem. Meu foco é Infraestrutura, Cloud e DevOps. Estudo Redes de Computadores na Anhanguera, com conclusão prevista para janeiro de 2029, e aprendo construindo laboratórios: Ubuntu Server, WSL, acesso SSH com chave privada e instâncias Amazon EC2.
-
-Gosto de diagnosticar o problema, encontrar a causa raiz e explicar a solução de um jeito simples. É assim que eu trabalho e é assim que eu aprendo.
-
-Também estudei inteligência artificial, IA generativa, engenharia de prompt, LLM, SLM e deep learning. Entender IA hoje é essencial no dia a dia e no trabalho. Vejo a IA como uma assistente: ela acelera, mas quem entende o sistema sou eu.
+Sou a Ana, curiosa por natureza: não sossego enquanto não entendo como as coisas funcionam por dentro. Estudo Redes de Computadores na Anhanguera (conclusão em 2029) e aprendo na prática, com laboratórios de Linux, SSH e AWS EC2.
 
 ## `//` Stack
 
@@ -55,7 +43,9 @@ Também estudei inteligência artificial, IA generativa, engenharia de prompt, L
 | Networking | IP addressing, Bridge mode |
 | Versioning | Git, GitHub |
 
-**Currently studying:** computer networks (TCP/IP, DNS, DHCP, subnets), cloud computing (IaaS, PaaS, SaaS), Python, SQL and MySQL.
+**Familiar with:** TCP/IP, DNS, DHCP, subnetting, IaaS, PaaS and SaaS.
+
+**Currently studying:** AWS Cloud Practitioner, Python, SQL and MySQL.
 
 ## `//` Labs and projects
 
@@ -70,7 +60,7 @@ Study roadmap and lab notes: Linux, AWS EC2 and what comes next.
 ## `//` Roadmap
 
 - Linux Fundamentals
-- Computer networks in practice: TCP/IP, DNS, DHCP and subnetting
+- Computer networks in hands-on labs
 - AWS cloud labs: Security Groups, Elastic IP and volumes
 - Docker and containers
 - DevOps fundamentals and automation with Python
