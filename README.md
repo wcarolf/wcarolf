@@ -42,6 +42,7 @@ Sou a Ana, curiosa por natureza: não sossego enquanto não entendo como as cois
 | Remote access | SSH, OpenSSH, PuTTY, key pairs (.pem/.ppk) |
 | Networking | IP addressing, Bridge mode |
 | Versioning | Git, GitHub |
+| Databases | MySQL setup, SQL queries (SELECT, WHERE, ORDER BY, IN, BETWEEN, LIKE) |
 
 **Familiar with:** TCP/IP, DNS, DHCP, subnetting, IaaS, PaaS and SaaS.
 
