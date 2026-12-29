@@ -71,6 +71,6 @@ LinkedIn: https://www.linkedin.com/in/anacarolinyfmachado
 
 <div align="center">
 
-<img src="footer.svg" alt="Next: Linux Fundamentals" width="100%" />
+<img src="footer.svg" alt="Now studying: Linux, AWS and DevOps" width="100%" />
 
 </div>
