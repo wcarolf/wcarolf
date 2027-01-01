@@ -12,13 +12,13 @@
 
 **Open to internships and junior roles in Infrastructure, Cloud and DevOps.**
 
-I am Ana, curious by nature: I do not rest until I understand how things work from the inside. I study Computer Networks at Anhanguera (graduating in 2029) and learn hands-on with Linux, SSH and AWS EC2 labs.
+I am Ana, curious by nature: I do not rest until I understand how things work from the inside. I study Computer Networks at Anhanguera (graduating in 2029) and learn hands-on with Linux, SSH and AWS EC2 labs. I work in sales and customer service, including after-sales and customer support.
 
 ## `//` Sobre mim
 
 **Busco estágio ou vaga júnior em Infraestrutura, Cloud e DevOps.**
 
-Sou a Ana, curiosa por natureza: não sossego enquanto não entendo como as coisas funcionam por dentro. Estudo Redes de Computadores na Anhanguera (conclusão em 2029) e aprendo na prática, com laboratórios de Linux, SSH e AWS EC2.
+Sou a Ana, curiosa por natureza: não sossego enquanto não entendo como as coisas funcionam por dentro. Estudo Redes de Computadores na Anhanguera (conclusão em 2029) e aprendo na prática, com laboratórios de Linux, SSH e AWS EC2. Trabalho com vendas e atendimento ao cliente, incluindo pós-venda e suporte a clientes.
 
 ## `//` Stack
 
