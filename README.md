@@ -58,7 +58,7 @@ WSL, Ubuntu Server virtual machine with Bridge networking, OpenSSH, PuTTY with p
 
 Study roadmap and lab notes: Linux, AWS EC2 and what comes next.
 
-**[Side study: watching an AI agent](https://github.com/wcarolf/devops-labs/tree/main/estudo-agente-ia)** (in Portuguese)
+**[Side study: watching an AI agent](https://github.com/wcarolf/devops-labs/tree/main/estudo-agente-ia)** · [Read in English](https://github.com/wcarolf/devops-labs/blob/main/estudo-agente-ia/README.en.md) · [Leia em português](https://github.com/wcarolf/devops-labs/blob/main/estudo-agente-ia/README.md)
 
 Estudo complementar: uma automação pessoal em que acompanhei, questionei e conferi o que o agente fazia.
 
