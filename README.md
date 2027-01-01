@@ -46,7 +46,9 @@ Sou a Ana, curiosa por natureza: não sossego enquanto não entendo como as cois
 
 **Familiar with:** TCP/IP, DNS, DHCP, subnetting, IaaS, PaaS and SaaS.
 
-**Currently studying:** Docker, Kubernetes, CI/CD with GitLab and Python.
+**Currently studying:** Python.
+
+**Up next:** Docker, Kubernetes and CI/CD with GitLab.
 
 ## `//` Labs and projects
 
