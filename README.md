@@ -58,6 +58,10 @@ WSL, Ubuntu Server virtual machine with Bridge networking, OpenSSH, PuTTY with p
 
 Study roadmap and lab notes: Linux, AWS EC2 and what comes next.
 
+**[Side study: watching an AI agent](https://github.com/wcarolf/devops-labs/tree/main/estudo-agente-ia)** (in Portuguese)
+
+Estudo complementar: uma automação pessoal em que acompanhei, questionei e conferi o que o agente fazia.
+
 ## `//` Roadmap
 
 - Linux Fundamentals
